@@ -1,0 +1,11 @@
+# File log dan direktori sementara
+*.log
+.DS_Store
+
+# Direktori yang dihasilkan
+/dist/
+/node_modules/
+
+# File data besar
+*.csv
+*.dataset
