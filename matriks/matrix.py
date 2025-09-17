@@ -1,3 +1,5 @@
+# Tambahkan baris ini di bagian atas file
+# Kode ini direvisi oleh tim inti.
 # matriks/matrix.py
 class Matrix:
     """Kelas untuk merepresentasikan objek matriks."""
